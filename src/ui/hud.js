@@ -67,8 +67,8 @@ export function createHUD({
         </div>
       </div>
       <div class="quick-links">
-        <a class="pill-link" href="https://kkr.genaistudio.in/" target="_blank" rel="noopener noreferrer">← Portfolio</a>
-        <a class="pill-link" href="https://kkr.genaistudio.in/webxr-projects.html" target="_blank" rel="noopener noreferrer">XR Lab ↗</a>
+        <a class="pill-link" href="https://kkraj18.github.io/kkr-portfolio/" target="_blank" rel="noopener noreferrer">← Portfolio</a>
+        <a class="pill-link" href="https://kkraj18.github.io/kkr-portfolio/webxr-projects.html" target="_blank" rel="noopener noreferrer">XR Lab ↗</a>
       </div>
     </div>
 

@@ -114,8 +114,8 @@ export const PORTFOLIO_GATE = {
   badge: 'LIVE PORTFOLIO',
   description:
     '20+ years bridging cinema post-production, interactive e-learning, and real-time WebXR experiences.',
-  url: 'https://kkr.genaistudio.in/',
-  labUrl: 'https://kkr.genaistudio.in/webxr-projects.html',
+  url: 'https://kkraj18.github.io/kkr-portfolio/',
+  labUrl: 'https://kkraj18.github.io/kkr-portfolio/webxr-projects.html',
   accent: '#22d3ee',
   secondary: '#a78bfa',
 };

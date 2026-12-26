@@ -1,6 +1,6 @@
 # KKK Nexus — Interactive 3D Metaverse Hub
 
-A zero-backend **Cyberpunk Sci-Fi Atrium Metaverse** built with **Three.js**, **custom GLSL shaders**, and **Vite**, linking all 7 live WebXR & 3D experiences from Karthikeyan's XR Lab (`https://kkr.genaistudio.in/webxr-projects.html`).
+A zero-backend **Cyberpunk Sci-Fi Atrium Metaverse** built with **Three.js**, **custom GLSL shaders**, and **Vite**, linking all 7 live WebXR & 3D experiences from Karthikeyan's XR Lab (`https://kkraj18.github.io/kkr-portfolio/webxr-projects.html`).
 
 ## Features
 
@@ -13,7 +13,7 @@ A zero-backend **Cyberpunk Sci-Fi Atrium Metaverse** built with **Three.js**, **
   5. **Heart Explorer** (WebXR Medical with live animated ECG wave)
   6. **WebXR AR Portal** (Custom GLSL swirling vortex doorway)
   7. **Cinema Lens** (3D Optics)
-  8. **Portfolio Nexus Gate** (Links to `https://kkr.genaistudio.in/`)
+  8. **Portfolio Nexus Gate** (Links to `https://kkraj18.github.io/kkr-portfolio/`)
 - **Avatar Selector, Live Customization Studio & Emotes**:
   - 3 procedural 3D archetypes (**Cyber Runner**, **Holo Architect**, **Synth Drone**)
   - Custom display name, suit finish, neon glow accent (swatches + color picker), and accessories (**Holo Halo**, **Cyber Wings**, **Companion Bot**, **Minimal**)
